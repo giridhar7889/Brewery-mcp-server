@@ -63,7 +63,7 @@ I chose **Open Brewery DB** because it perfectly represents the value of MCP:
 - `get_random_brewery()`: Returns a random discovery.
 - `filter_breweries_by_type(type_name, city)`: Narrow down by specific types like "micro", "brewpub", or "regional".
 
-### Demo Video -https://www.loom.com/share/f650892ab62247a2a54ff2803afdc27e
+
 ### Example Prompt
 
 **User:** 
